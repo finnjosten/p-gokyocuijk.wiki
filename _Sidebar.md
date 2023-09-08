@@ -2,4 +2,5 @@
 ### [Home](https://github.com/BlackSparowYT/p-gokyocuijk/wiki)
 ***
 ## Inschrijf formulieren
-### [Formulier aanpassen](https://github.com/BlackSparowYT/p-gokyocuijk/wiki/inschrijf-formulier-aanpassen)
+### [Inschrijf Formulier aanpassen](https://github.com/BlackSparowYT/p-gokyocuijk/wiki/inschrijf-formulier-aanpassen)
+### [Toernooi Formulier aanpassen](https://github.com/BlackSparowYT/p-gokyocuijk/wiki/inschrijf-formulier-aanpassen)
